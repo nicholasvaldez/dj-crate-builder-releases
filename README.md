@@ -44,7 +44,9 @@ Filters help narrow things down:
 
 ## Install
 
-1. [Download the latest `.dmg`](https://github.com/nicholasvaldez/dj-crate-builder-releases/releases/latest) and open it.
+1. Check your chip in **Apple menu → About This Mac**, then [download the latest version](https://github.com/nicholasvaldez/dj-crate-builder-releases/releases/latest) for it and open it:
+   - **Apple M1 or later:** the file ending in `-silicon.dmg`
+   - **Intel:** the file ending in `-intel.dmg`
 2. Drag **DJ Crate Builder** into **Applications**.
 3. Open the app.
 
@@ -59,7 +61,6 @@ From version 2.1.0 on, the app tells you when there's an update to download.
 
 - **Best playlist format:** one song per line, as `Artist - Title`.
 - **Spotify import:** only works for invited testers with Spotify Premium, and only with playlists you own. Pasting a list or a CSV works for everyone.
-- **Apple silicon Macs:** your Mac may ask to install Rosetta, which lets it run apps made for Intel Macs.
 
 ## Found a bug?
 
